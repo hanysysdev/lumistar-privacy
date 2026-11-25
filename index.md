@@ -1,7 +1,7 @@
 # Privacy Policy for Lumistar
 
 Effective date: October 2, 2026
-Last updated: [the day you publish this version]
+Last updated: November 25, 2026
 
 Lumistar ("the app") is an IPTV player for Android phones, tablets and Google TV, and for iPhone and iPad. This policy covers all of them and explains what the app does with your information. In short: we don't run servers that receive your data, we don't have accounts, and we don't use ads, tracking or analytics of our own.
 
