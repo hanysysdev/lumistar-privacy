@@ -1,54 +1,74 @@
-Privacy Policy for Lumistar
-Effective Date: October 2, 2026
+# Privacy Policy for Lumistar
 
-Last Updated: October 2, 2026
+Effective date: October 2, 2026
+Last updated: [the day you publish this version]
 
-Lumistar ("we," "our," or "us") respects your privacy. This Privacy Policy applies to our Android mobile application Lumistar (the "App").
+Lumistar ("the app") is an IPTV player for Android phones, tablets and Google TV, and for iPhone and iPad. This policy covers all of them and explains what the app does with your information. In short: we don't run servers that receive your data, we don't have accounts, and we don't use ads, tracking or analytics of our own.
 
-1. Information Processed Locally
-To function as an IPTV media player, Lumistar processes the following information strictly on your local device:
+## 1. What the app stores on your device
 
-IPTV Credentials & Playlists: IPTV M3U/M3U8 URLs, Xtream Codes API credentials (server URL, username, password), or playlist configurations provided directly by you.
+- **Your sources**: the server address, username and password of each Xtream Codes account, or the address of each M3U playlist and EPG guide you add.
+- **Your library and activity**: favorites, watch progress, recently watched channels, recent searches, programme reminders and your settings.
+- **Downloads**: movies and episodes you choose to download, saved in the app's own storage.
+- **Information about titles and channels**: posters, descriptions, ratings and logos the app looks up, kept as a cache.
+- **App lock**: if you turn on the app lock, your PIN is stored on the device. Fingerprint or Face ID is checked by your device's system; the app never sees your biometric data.
 
-App Preferences & Favorites: Favorite channels, movies, series, watch history, and custom playlist configurations.
+This information stays on your device. We (the developer) never receive it. Uninstalling the app, or clearing its data, deletes it.
 
-Zero Data Transmission to Us: All playlist URLs, Xtream credentials, favorites, and settings remain stored exclusively within the App’s local storage on your device. We do not operate a backend server to collect, record, host, or transmit your credentials, playlist links, or viewing habits.
+**Device backup.** On Android, the system's own backup (to your Google account) may include the app's data, including your sources, if backup is turned on in your device settings. On iPhone and iPad, iCloud or computer backups may include it in the same way. These backups are run by Google or Apple under their own terms.
 
-2. Connection to Third-Party IPTV Services
-When you input your IPTV URL or Xtream Codes credentials, the App connects directly from your device to your chosen IPTV service provider to retrieve channel lists and stream media content.
+## 2. Who the app connects to, and why
 
-We do not host, sell, manage, or supply any IPTV playlists or content streams.
+The app only connects to these services, and only to do what you ask:
 
-Any data sent during streaming (such as requests to play a stream) occurs directly between your Android device and your IPTV service provider. Please refer to your IPTV provider's terms and privacy policy regarding their server practices.
+| Service | Why | What it receives |
+|---|---|---|
+| **Your IPTV provider(s)** (the servers you add) | To sign in, load channels, the guide, movies and series, and play streams | Your username and password for that provider, and the requests for what you browse and watch |
+| **TMDB** (themoviedb.org) | Posters, descriptions, cast, ratings, trailers and title logos | The names, years and IDs of titles in your catalog |
+| **fanart.tv** | Title logos | The TMDB / TheTVDB ID of a title |
+| **MDBList** (mdblist.com) | IMDb, Rotten Tomatoes and other ratings | The ID of a title |
+| **iptv-org** and **Picons** public lists (hosted on GitHub) | Channel logos | Nothing about you; the app downloads the public lists |
+| **YouTube** | Playing trailers you open | The trailer's video ID. YouTube's own privacy policy applies to playback |
+| **Cloudflare (1.1.1.1) and Google (8.8.8.8) secure DNS** | Only when your network's DNS fails to find your provider's server | The name of your provider's server |
 
-3. Analytics, Tracking, and Advertising
-No Analytics: Lumistar does not use tracking tools, diagnostic telemetry, or analytics SDKs to track app usage.
+These services see your device's IP address, as any internet service does. Your provider username and password are sent only to that provider.
 
-No Accounts: Lumistar does not require registration, login accounts, or personal details (such as your name or email address).
+If you add your own API keys for TMDB, fanart.tv or MDBList in Settings, they are stored on your device and sent only to that service.
 
-No Advertisements: The App does not contain third-party ad networks or ad-tracking tools.
+## 3. Features that use your device's hardware
 
-4. Device Permissions
-Lumistar may request standard permissions to deliver media player functionality:
+- **Camera**: used only to scan the QR code shown on your TV when you send your sources from your phone to your TV. The image is read on your device and isn't saved or uploaded. On Android, the QR reader is Google's ML Kit, which sends Google anonymous diagnostic data about the scanner (device model, app version, performance, errors), as Google describes in its ML Kit data disclosure.
+- **Local network**: sending your sources from your phone to your TV happens directly between the two devices on your home network. It doesn't go through the internet or any server of ours. The transfer needs a one-time code shown on the TV and ends when it's done or expires.
+- **Microphone / voice search**: when you tap the microphone, your phone's own speech service (Google on Android, Apple on iPhone and iPad) turns your speech into text. The app only receives the text.
+- **Casting** (Chromecast, Google TV, AirPlay): the stream you cast, including its address, is sent to the device you choose on your network. Google's Cast SDK sends Google anonymous usage and diagnostic data about casting, as Google describes in its Cast SDK data disclosure.
+- **Notifications**: used for download progress and programme reminders you set. They're created on your device.
 
-Internet Access: Required solely to load playlist data and stream content from your designated IPTV provider directly to your device.
+## 4. What we don't do
 
-Storage / Media Access: Used locally to save offline playlist caches, app preferences, or local configurations on your device.
+- No ads, and no advertising IDs.
+- No analytics or crash reporting of our own.
+- No accounts or sign-in with us.
+- We don't sell, rent or share your information. We don't receive it in the first place.
 
-5. Data Deletion and Storage Management
-Because all playlist configurations, credentials, and favorite items are stored strictly in the App's local storage:
+## 5. Content
 
-You can instantly clear all stored data, playlists, and credentials at any time by clearing the App's data via Android Settings > Apps > Lumistar > Storage > Clear Data.
+Lumistar doesn't provide any channels, movies or series. All content comes from the providers you add, under your agreement with them.
 
-Uninstalling Lumistar permanently removes all saved playlists, credentials, and favorites from your device.
+## 6. Children
 
-6. Children's Privacy
-Because Lumistar does not collect, request, or share any personal information, it fully complies with international children's privacy regulations, including COPPA and GDPR.
+The app isn't directed at children under 13. We don't collect personal information from anyone, including children.
 
-7. Changes to This Privacy Policy
-We may update our Privacy Policy periodically. Any updates will be reflected on this page with a revised "Last Updated" date.
+## 7. Your choices
 
-8. Contact Us
-If you have any questions regarding this Privacy Policy, you can contact us:
+- Delete a source in Settings › Sources to remove it and its data.
+- Clear recent searches, favorites and downloads in the app.
+- Clear the app's data (Android: Settings › Apps › Lumistar › Storage › Clear data) or uninstall the app to remove everything.
+- Turn off the app lock, reminders or notifications at any time.
 
-Email: hanysys.dev@gmail.com
+## 8. Changes
+
+If this policy changes, the new version will be posted here with a new date.
+
+## 9. Contact
+
+hanysys.dev@gmail.com
